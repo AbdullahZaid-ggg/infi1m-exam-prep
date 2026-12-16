@@ -1,0 +1,50 @@
+@import "tailwindcss";
+@import "katex/dist/katex.min.css";
+
+@layer base {
+  body {
+    font-family: 'Inter', 'Heebo', system-ui, -apple-system, sans-serif;
+  }
+
+  .font-hebrew {
+    font-family: 'Heebo', 'Frank Ruhl Libre', system-ui, sans-serif;
+  }
+
+  .font-arabic {
+    font-family: 'IBM Plex Sans Arabic', system-ui, sans-serif;
+  }
+
+  .font-mono-code {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.5);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(71, 85, 105, 0.7);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.9);
+}
+
+/* KaTeX LTR isolation inside RTL Hebrew paragraphs */
+.katex-display {
+  direction: ltr;
+  unicode-bidi: isolate;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.35rem 0;
+}
+
+.katex {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
